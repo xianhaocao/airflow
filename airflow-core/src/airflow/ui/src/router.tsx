@@ -60,6 +60,7 @@ import { RenderedTemplates } from "src/pages/TaskInstance/RenderedTemplates";
 import { TaskInstances } from "src/pages/TaskInstances";
 import { Variables } from "src/pages/Variables";
 import { XCom } from "src/pages/XCom";
+import LowCodeDagEditor from "src/pages/LowCodeDagEditor/LowCodeDagEditor";
 
 import { client } from "./queryClient";
 
@@ -95,6 +96,10 @@ export const routerConfig = [
       {
         element: <DagsList />,
         path: "dags",
+      },
+      {
+        element: <LowCodeDagEditor />,
+        path: "lowcode-dag-editor",
       },
       {
         element: (
